@@ -22,15 +22,15 @@ All my games: [**the stone** on Google Play](https://play.google.com/store/apps/
 
 **Qwen Studio**: a desktop app for creating and editing images that combines AI with hand drawing. It can generate images, edit images, create animations and make VFX, and I built it to speed up my own game art pipeline. The source code is not public; this page only shows results from some of its features.
 
+**Animation and VFX:** from one original character (left), the app makes an animation and visual effects.
+
+| Original character | Animation: walk | VFX: lightning strike | VFX: magic aura |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/character.png" height="220"> | <img src="assets/walk.gif" height="220"> | <img src="assets/lightning-strike.gif" height="220"> | <img src="assets/idle-magic.gif" height="220"> |
+
 **Image editing:** the original character (left), then edits made in the app: a new expression (middle) and a new outfit (right), keeping the same character design.
 
 <img src="assets/sosanh_3buoc.png" width="520">
-
-**Animation and VFX:** an animation made from the character image, plus two visual effects.
-
-| Animation: walk | VFX: lightning cast | VFX: magic aura |
-| :---: | :---: | :---: |
-| <img src="assets/walk.gif" height="220"> | <img src="assets/cast-lightning.gif" height="220"> | <img src="assets/idle-magic.gif" height="220"> |
 
 ### 🧰 Skills
 
