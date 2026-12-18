@@ -28,10 +28,6 @@ All my games: [**the stone** on Google Play](https://play.google.com/store/apps/
 | :---: | :---: | :---: | :---: |
 | <img src="assets/character.png" height="220"> | <img src="assets/walk.gif" height="220"> | <img src="assets/lightning-strike.gif" height="220"> | <img src="assets/idle-magic.gif" height="220"> |
 
-**Image editing:** the original character (left), then edits made in the app: a new expression (middle) and a new outfit (right), keeping the same character design.
-
-<img src="assets/sosanh_3buoc.png" width="520">
-
 ### 🧰 Skills
 
 **Engine & code:** Unity 6 · Cocos Creator · C# · URP shaders · Netcode for GameObjects · NavMesh AI · custom editor tools · Unity Test Framework · Python · WPF
