@@ -30,7 +30,7 @@ All my games: [**the stone** on Google Play](https://play.google.com/store/apps/
 
 ### 🧰 Skills
 
-**Engine & code:** Unity 6 · Cocos Creator · C# · URP shaders · Netcode for GameObjects · NavMesh AI · custom editor tools · Unity Test Framework · Python · WPF
+**Engine & code:** Unity 6 · Cocos Creator · C# · URP shaders · Netcode for GameObjects · NavMesh AI · custom editor tools · automated testing (AI-assisted) · Python · WPF
 **Art:** Blender · Adobe tools · 2D sprite animation
 **Publishing:** Google Play Console · ads · in-app purchases
 **Workflow:** Git · AI-assisted development with Claude Code
